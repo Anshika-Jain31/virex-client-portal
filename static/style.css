@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    padding: 40px;
+}
+
+h2, h3 {
+    color: #333;
+}
+
+form input, form textarea, button {
+    padding: 8px;
+    margin: 6px 0;
+    width: 300px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}

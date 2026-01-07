@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Client Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>My Projects</h2>
+    <a href="{{ url_for('main.logout') }}">Logout</a>
+
+    <ul>
+        {% for project in projects %}
+        <li>
+            {{ project.name }} - {{ project.status }}
+            <a href="/project/{{ project.id }}">View</a>
+        </li>
+        {% else %}
+        <li>No projects assigned yet.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
